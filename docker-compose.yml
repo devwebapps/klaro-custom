@@ -1,0 +1,12 @@
+services:
+  klaro:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: klaro-builder
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: npm run dev
+    ports:
+      - "5173:5173"

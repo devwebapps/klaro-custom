@@ -1,0 +1,3 @@
+[submodule "klaro"]
+	path = klaro
+	url = https://github.com/devwebapps/klaro

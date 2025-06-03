@@ -1,0 +1,22 @@
+# Node.js dependencies
+node_modules/
+
+# Vite build output
+public/
+
+dist/
+
+# Klaro build output (inside submodule, if needed)
+klaro/dist/
+
+# Environment files
+.env
+.env.local
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.env
