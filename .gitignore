@@ -1,9 +1,8 @@
 # Node.js dependencies
 node_modules/
 
-# Vite build output
+# Build output
 public/
-
 dist/
 
 # Klaro build output (inside submodule, if needed)
@@ -17,6 +16,7 @@ klaro/dist/
 .DS_Store
 Thumbs.db
 
-# IDE files
+# IDE / Editor files
 .vscode/
-.env
+.idea/
+*.iml
