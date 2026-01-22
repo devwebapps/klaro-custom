@@ -2,15 +2,16 @@ import { defineConfig } from 'vite';
 import { resolve } from 'path';
 
 export default defineConfig({
+    publicDir: false,
     build: {
-        outDir: 'public',
+        outDir: 'dist',
         emptyOutDir: true,
         rollupOptions: {
             input: resolve(__dirname, 'src/index.js'),
             output: {
-                entryFileNames: 'klaro.js',
+                entryFileNames: 'klaro-custom.js',
                 format: 'iife',
-                dir: 'public',
+                dir: 'dist',
             },
         },
     },
