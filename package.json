@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "description": "Custom Klaro integration with config and bundling for Laravel",
   "scripts": {
-    "build": "vite build",
+    "build": "vite build && mkdir -p dist && cp ./klaro/dist/klaro-no-translations.js ./dist/klaro.js && cp ./klaro/dist/klaro-no-translations.css ./dist/klaro.css && cp ./styles/klaro-overrides.css ./dist/klaro-overrides.css",
     "dev": "vite --host 0.0.0.0",
     "preview": "vite preview",
-    "clean": "rm -rf public"
+    "clean": "rm -rf dist"
   },
   "keywords": [
     "klaro",

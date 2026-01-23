@@ -1,7 +1,7 @@
 # Project defaults
 PROJECT_NAME=klaro-custom
 SERVICE_NAME=klaro
-BUILD_DIR=public
+BUILD_DIR=dist
 
 .DEFAULT_GOAL := help
 

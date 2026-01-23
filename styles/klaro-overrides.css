@@ -1,0 +1,5 @@
+/* Example override */
+.klaro .cookie-notice {
+    border-radius: 12px !important;
+    padding: 16px !important;
+}

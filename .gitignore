@@ -3,7 +3,6 @@ node_modules/
 
 # Build output
 public/
-dist/
 
 # Klaro build output (inside submodule, if needed)
 klaro/dist/
